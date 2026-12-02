@@ -1,83 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Страница отзывов на товары.">
-  <title>Отзывы — МастерИнструмент</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/reviews.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">МастерИнструмент</a>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="reviews.html" aria-current="page">Отзывы</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#contacts">Обратная связь</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main class="main-content">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-      <a class="breadcrumbs__link" href="index.html">Главная</a>
-      <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
-      <span class="breadcrumbs__current" aria-current="page">Отзывы</span>
-    </nav>
-
-    <section class="section category-page">
-      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 20px;">
-        <h1 class="section__title category-page__title" style="margin-bottom: 0;">Отзывы о товарах</h1>
-      </div>
-
-      <p class="category-page__text">
-        Здесь вы можете ознакомиться с реальными мнениями наших покупателей или поделиться своим впечатлением об инструменте.
-      </p>
-
-      <!-- Блок со списком отзывов -->
-      <div class="category-reviews" id="reviews" aria-live="polite" style="display: grid; gap: 16px;">
-        <article style="padding: 16px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background-color: var(--color-bg);">
-          <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
-            <h3 style="margin: 0; font-size: 1.1rem;">Алексей Петров</h3>
-            <span style="color: #e49b00; letter-spacing: 0.08em;">★★★★★</span>
-          </div>
-          <p style="margin: 0 0 8px 0; color: var(--color-muted); font-size: 0.9rem;">Товар: Аккумуляторная дрель-шуруповерт</p>
-          <p style="margin: 0;">Отличный шуруповерт! Брал для дачи и дома, заряда аккумуляторов хватает надолго, в руке лежит удобно.</p>
-        </article>
-
-        <article style="padding: 16px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background-color: var(--color-bg);">
-          <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
-            <h3 style="margin: 0; font-size: 1.1rem;">Алексей Алексеев</h3>
-            <span style="color: #e49b00; letter-spacing: 0.08em;">★★★★☆</span>
-          </div>
-          <p style="margin: 0 0 8px 0; color: var(--color-muted); font-size: 0.9rem;">Товар: Набор слесарных инструментов</p>
-          <p style="margin: 0;">Качественный металл, кейс прочный. Трещотки работают плавно. Рекомендую к покупке.</p>
-        </article>
-      </div>
-
-      <div style="margin-top: 24px;">
-        <a class="button button--secondary category-page__back" href="catalog.html">Вернуться в каталог</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="site-footer__content">
-      <p class="site-footer__text">&copy; 2026 Магазин «Мастер на все руки». Все права защищены.</p>
-      <p class="site-footer__text">Телефон: +7 (800) 555-35-35</p>
-    </div>
-  </footer>
-
-  <button class="scroll-top" id="scroll-top-btn" aria-label="Прокрутить наверх" hidden>
-    ↑
-  </button>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17251e" />
+    <meta name="description" content="Отзывы покупателей магазина инструментов «Мастер на все руки»." />
+    <title>Отзывы покупателей — Мастер на все руки</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
